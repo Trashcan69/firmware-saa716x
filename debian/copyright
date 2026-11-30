@@ -1,0 +1,18 @@
+Format: https://www.debian.org/doc/packaging-manuals/copyright-format/1.0/
+Upstream-Name: firmware-saa716x
+Upstream-Contact: Marcel Jueling <Marcel.Jueling@gmx.de>
+Source: https://www.jueling.de/git/firmware-saa716x.git
+
+Files: technotrend/*
+Copyright: Unknown
+License: unknown
+ The three firmware images are binary files. The available files and
+ upstream download references do not establish their copyright holders
+ or grant a license to redistribute them. Their licensing status is
+ therefore unknown and requires confirmation from the rights holder.
+
+Files: README.md debian/*
+Copyright: 2026 Marcel Jueling <Marcel.Jueling@gmx.de>
+License: unknown
+ The license of these packaging and documentation files has not been
+ documented by their author.
