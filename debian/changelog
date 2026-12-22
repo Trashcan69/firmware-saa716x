@@ -1,0 +1,20 @@
+firmware-saa716x (0.3) unstable; urgency=medium
+
+  * Complete the installation instructions and update Debian metadata
+    for Trixie.
+  * Record the unknown firmware licensing pending confirmation from
+    the rights holder.
+
+ -- Marcel Jueling <Marcel.Jueling@gmx.de>  Sat, 28 Nov 2026 17:43:16 +0100
+
+firmware-saa716x (0.2) unstable; urgency=medium
+
+  * Changed section
+
+ -- Marcel Jueling <Marcel.Jueling@gmx.de>  Sun,  1 May 2026 18:42:14 +0200
+
+firmware-saa716x (0.1) unstable; urgency=medium
+
+  * Initial release
+
+ -- Marcel Jueling <Marcel.Jueling@gmx.de>  Thu, 30 Apr 2026 12:20:29 +0200
